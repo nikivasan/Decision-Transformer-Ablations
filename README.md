@@ -50,5 +50,4 @@ Presentation/
 **Notes:** 
 * We recommend running this notebook in Co-Lab. We cannot guarantee the same performance if run locally or in another environment.
 * If working in Google Drive, please adjust any path variables if necessary to work in your environment.
-* The model datasets and checkpoints for the Vision notebook are hosted in publicly accessible google drive links. We recommend adding them to your project folder under their respective sub-folders (e.g. datasets/MsPacman_Expert/episodes_1000.pkl) for the most native integration with the existing code.
-* If the datasets for the Vision ablation are inaccessible due to size, the code will generate the data for the 1k size. 
+* The model datasets and checkpoints for the Vision notebook are hosted in publicly accessible google drive links. We recommend adding them to your project folder under their respective sub-folders (e.g. `datasets/MsPacman_Expert/episodes_1000.pkl`) for the most native integration with the existing code. Alternatively, if offline data is not found, the code will automatically generate new data, it will just increase runtime of the notebook.
