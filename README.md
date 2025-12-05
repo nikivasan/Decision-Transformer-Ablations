@@ -43,7 +43,7 @@ DT-GNN-Complete/
 └── DT-GNN-Final.ipynb                 # Self-contained notebook for GNN state encoder analysis
 
 Presentation/
-├── Final Presentation Slides.pptx     # Slide deck for final project presentation
+├── final_presentation_slides.pdf     # Slide deck for final project presentation
 └── video.txt                          # YouTube link to presentation recording
 ```
 
